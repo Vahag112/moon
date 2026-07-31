@@ -1,0 +1,82 @@
+.inTouch{
+    padding-top:7rem ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6rem;
+
+   
+
+        h2{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #052501;
+            font-size: 5rem;
+            
+            span{
+                color: #4BC714;
+                font-weight: normal;
+                border-bottom:1px solid black ;
+                padding: 0 5rem ;
+            }
+        }
+
+        
+    
+    .box{
+        width: 100%;
+        height: 70rem;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+        iframe{
+            width: 100%;
+            height: 100%;   
+
+        }
+
+        .container{
+            top: 50%;
+            transform: translateY(-50%);
+            position: absolute;
+        }
+
+        form{
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            justify-content: center;
+            gap: 3rem;
+            padding: 5rem 3rem;
+            max-width: 50rem;
+            width: 100%;
+            background: #052501;
+
+            input{
+                width: 100%;
+                padding: .5rem;
+                font-size: 1.6rem;
+
+            }   
+            textarea{
+                width: 100%;
+                height: 10rem;
+                font-size: 1.6rem;
+                padding: 0.5rem;
+
+            }
+
+            button{
+                margin-top: 1rem;
+                padding: 1rem 3.5rem;
+                font-size: 1.7rem;
+                border-radius: .8rem;
+            }
+        }
+    }
+}

@@ -1,0 +1,49 @@
+.about{
+    padding: 15rem 0rem;
+
+    .container{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4rem;
+
+        .content{
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            justify-content: center;
+            gap: 4rem;
+
+            h2{
+                font-size: 5rem;
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                gap: 1rem;
+                font-weight: 600;
+                color: #163F03;
+                border-bottom:1px solid black ;
+                
+                span{
+                    font-weight: 100;
+                    color: #63CE33;
+                }
+            }
+
+            p{
+                font-size: 1.7rem;
+                line-height: 3rem;
+                max-width: 50rem;
+                width: 100%;
+            }
+
+            button{
+                padding: 0.8rem 3.5rem;
+                font-size: 1.7rem;
+                border-radius: 0.8rem;
+                background: #163F03;
+                color: white;
+            }
+        }
+    }
+}

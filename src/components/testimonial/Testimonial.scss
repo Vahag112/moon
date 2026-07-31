@@ -1,0 +1,75 @@
+.testimonial {
+
+    .container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 7rem;
+
+        h2 {
+            font-size: 5rem;
+            color: #052501;
+            border-bottom: 1px solid black;
+        }
+
+
+        .content {
+            display: flex;
+            align-items: end;
+            justify-content: center;
+        }
+
+        .imgDiv {
+            display: flex;
+            flex-direction: column;
+            align-items: end;
+            justify-content: center;
+
+            .img1 {
+                padding: 1rem;
+                background: #4BC714;
+            }
+
+            .img2{
+                width: 3.5rem;
+            }
+        }
+       
+
+        .content2 {
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            justify-content: center;
+            gap: 4rem;
+
+            .box {
+                padding-left: 4rem;
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+
+                h3 {
+                    font-size: 3rem;
+                    font-weight: normal;
+                }
+
+                span {
+                    color: #4BC714;
+                    font-size: 2rem;
+                    font-weight: bold;
+                }
+            }
+
+            p {
+                padding: 1rem;
+                background: #052501;
+                text-align: center;
+                color: white;
+                padding: 4rem;
+                font-size: 1.7rem;
+            }
+        }
+    }
+}
